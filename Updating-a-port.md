@@ -1,0 +1,1 @@
+- Get the timestamp of the last commit: `git log -1 --pretty=format:%ct`.
